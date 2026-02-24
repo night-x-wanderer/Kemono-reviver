@@ -1,12 +1,14 @@
 // ==UserScript==
 // @name         Stripchat/Tsyndicate Killer (Anti-Crash)
 // @namespace    http://tampermonkey.net/
-// @version      2.1
+// @version      2.2
 // @description  Blocks all Tsyndicate/Stripchat script injections, pixel tracking, and network requests to prevent memory leaks and browser crashes.
 // @author       wsVIC
 // @match        *://kemono.cr/*
 // @run-at       document-start
 // @grant        none
+// @updateURL https://raw.githubusercontent.com/night-x-wanderer/Kemono-reviver/master/main.user.js
+// @downloadURL https://raw.githubusercontent.com/night-x-wanderer/Kemono-reviver/master/main.user.js
 // ==/UserScript==
 
 (function () {
