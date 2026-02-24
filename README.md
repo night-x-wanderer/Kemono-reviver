@@ -24,6 +24,12 @@ With Tampermnokey installed, clicking [this link](https://raw.githubusercontent.
 
 Or install `main.user.js` yourself.
 
+## Mobile Installation
+
+To use it on your phone, `Microsoft Edge` browser is recommended since it supports extensions. (Chrome doesn't)
+
+Install Tampermonkey on it and install this script.
+
 ## License
 
 MIT
