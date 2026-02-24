@@ -20,7 +20,7 @@ A Userscript designed to fix severe memory leaks and intrusive advertisement iss
 
 You can install this script via [Tampermonkey](https://www.tampermonkey.net/)
 
-With Tampermnokey installed, clicking [this link] should trigger an install.
+With Tampermnokey installed, clicking [this link](https://github.com/night-x-wanderer/Kemono-reviver/raw/refs/heads/master/main.user.js) should trigger an install.
 
 Or install `main.user.js` yourself.
 
